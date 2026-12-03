@@ -6,7 +6,6 @@
   "author": { "name": "awork", "url": "https://www.awork.com" },
   "homepage": "https://support.awork.com/en/articles/awork-mcp-server-QMtji6JCnzhp",
   "privacyPolicyUrl": "https://www.awork.com/legal-and-privacy/privacy-policy-awork-app",
-  "icon": "assets/icon.png",
   "license": "MIT",
   "keywords": ["awork", "project-management", "tasks", "time-tracking"]
 }
