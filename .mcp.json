@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "awork": {
+      "type": "http",
+      "url": "https://api.awork.com/api/v1/mcp"
+    }
+  }
+}
